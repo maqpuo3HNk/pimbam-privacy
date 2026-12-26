@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности / Privacy Policy — PimBam</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --panel: #0e1428;
+      --border: rgba(0, 245, 255, 0.28);
+      --cyan: #00f5ff;
+      --gold: #ffbe0b;
+      --text: #eef4ff;
+      --muted: #a6b4d0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 40px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      line-height: 1.62;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 20px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+    .brand { font-size: 18px; font-weight: 900; color: var(--cyan); letter-spacing: 0.6px; }
+    .lang-switch { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid rgba(0,245,255,0.35);
+      background: rgba(255,255,255,0.06);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 7px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--cyan); color: #050812; border-color: #fff; }
+    h1 { margin: 0 0 8px; font-size: 24px; color: var(--cyan); }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    strong, code { color: var(--text); }
+    code { background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+    .meta { font-size: 13px; color: var(--gold); font-weight: 700; margin-bottom: 14px; }
+    .note-box {
+      background: rgba(0, 245, 255, 0.08);
+      border: 1px solid rgba(0, 245, 255, 0.25);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+    .hidden { display: none; }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">PIMBAM • PRIVACY POLICY</div>
+      <div class="lang-switch">
+        <button class="lang-btn active" id="btn-ru" onclick="setLang('ru')">🇷🇺 Русский</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">🇺🇸 English</button>
+      </div>
+    </div>
+
+    <div id="sec-ru">
+      <h1>Политика конфиденциальности — PimBam</h1>
+      <div class="meta">Дата редакции: 26 декабря 2026 г. • Версия игры: 1.6.0 • Идентификатор пакета: <code>com.dmitrydev.pimbam</code></div>
+
+      <p>Настоящая Политика конфиденциальности определяет порядок обработки и защиты информации пользователей мобильной игры <strong>PimBam</strong> (далее — «Приложение»), разработанной в соответствии с требованиями <strong>Закона Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных»</strong>, Правилами программы разработчиков <strong>Google Play</strong>, правилами <strong>Apple App Store</strong>, <strong>GDPR</strong> и <strong>COPPA</strong>.</p>
+
+      <div class="note-box">
+        <strong>100% без рекламы и трекинга:</strong> Приложение <strong>НЕ содержит никакой рекламы</strong>, не использует рекламные SDK (AdMob и др.), не требует регистрации аккаунта и <strong>НЕ собирает</strong> ваше ФИО, паспортные данные, номер телефона, адрес, контакты, фотографии, доступ к камере, микрофону, точной GPS-геолокации или рекламным идентификаторам (GAID / IDFA).
+      </div>
+
+      <h2>1. Какие данные и для чего обрабатываются</h2>
+      <ul>
+        <li><strong>Локальное сохранение на устройстве (<code>localStorage</code>):</strong> прогресс волн, монеты, кристаллы, открытые скиллы и косметика, локальный вымышленный никнейм, игровой тег (<code>#XXXX</code>), коды друзей и настройки звука/языка/уведомлений. Эти данные хранятся исключительно на вашем устройстве.</li>
+        <li><strong>Firebase (Google Cloud, анонимная аутентификация и таблица друзей — опционально):</strong> при включённой облачной синхронизации Приложение использует исключительно <strong>Firebase Anonymous Authentication</strong> (без e-mail и пароля) для фиксации обезличенных игровых событий (старт забега, достигнутая волна) и публикации только публичного игрового профиля под вымышленным тегом: <code>{ nick, tag, bestScore, bestWave, bestPinballScore, updatedAt }</code>. При отключённом интернете или отключённой облачной синхронизации эти сведения остаются только на устройстве.</li>
+        <li><strong>Встроенные покупки (Google Play Billing и Apple StoreKit):</strong> необязательная разовая покупка поддержки разработчика <code>com.dmitrydev.pimbam.apex_core</code> обрабатывается исключительно защищёнными системами Google Play и Apple App Store. Разработчик никогда не получает реквизиты вашей банковской карты.</li>
+        <li><strong>Локальные уведомления:</strong> при вашем согласии Приложение может планировать на самом устройстве (без отправки данных на сервер) одно напоминание через 24 часа после закрытия игры о доступной награде дня. Вы можете отключить уведомления в любой момент в «Настройках» игры.</li>
+      </ul>
+
+      <h2>2. Права пользователя и удаление данных (в т.ч. по Закону РБ № 99-З)</h2>
+      <p>В соответствии со статьями 10–13 Закона Республики Беларусь № 99-З и статьёй 17 GDPR вы вправе в любое время отозвать согласие и удалить все свои данные:</p>
+      <ul>
+        <li><strong>Мгновенное удаление локальных данных:</strong> откройте в игре <em>Настройки → Сбросить прогресс</em> либо просто удалите Приложение с устройства.</li>
+        <li><strong>Управление уведомлениями:</strong> через переключатель «Уведомления» в Настройках игры или системные настройки Android/iOS.</li>
+        <li><strong>Удаление облачной записи профиля (<code>players/{tag}</code>):</strong> отправьте письмо на контактный адрес ниже с указанием вашего игрового тега (например, <code>#AB12</code>) — запись будет удалена безвозвратно в течение 72 часов.</li>
+      </ul>
+
+      <h2>3. Конфиденциальность несовершеннолетних</h2>
+      <p>Приложение не содержит рекламы, не запрашивает сведения, позволяющие идентифицировать личность, и безопасно для игроков любого возраста (COPPA / GDPR).</p>
+
+      <h2>4. Контакты оператора / разработчика</h2>
+      <p>По всем вопросам защиты персональных данных, удаления сведений или поддержки обращайтесь напрямую к разработчику:<br>
+      E-mail: <a href="mailto:dimaignat001@gmail.com"><strong>dimaignat001@gmail.com</strong></a></p>
+    </div>
+
+    <div id="sec-en" class="hidden">
+      <h1>Privacy Policy — PimBam</h1>
+      <div class="meta">Effective Date: December 26, 2026 • App Version: 1.6.0 • Package ID: <code>com.dmitrydev.pimbam</code></div>
+
+      <p>This Privacy Policy explains how the mobile arcade game <strong>PimBam</strong> (the "App") handles user data in compliance with <strong>Law of the Republic of Belarus No. 99-Z "On Personal Data Protection"</strong>, <strong>Google Play User Data Policy</strong>, <strong>Apple App Store Guidelines</strong>, <strong>GDPR</strong>, and <strong>COPPA</strong>.</p>
+
+      <div class="note-box">
+        <strong>100% Ad-Free &amp; Privacy First:</strong> PimBam contains <strong>NO third-party advertising</strong> and NO advertising SDKs or ad identifiers (GAID / Apple IDFA). It requires no account registration and does <strong>NOT collect</strong> your real name, national ID, phone number, address, contacts, camera, microphone, or GPS location.
+      </div>
+
+      <h2>1. Data Processed &amp; Purpose</h2>
+      <ul>
+        <li><strong>Local On-Device Storage (<code>localStorage</code>):</strong> game progress, coins, gems, unlocked skills &amp; cosmetics, chosen in-game nickname, random player tag (<code>#XXXX</code>), friend leaderboard codes, and audio/language/notification preferences remain strictly on your device.</li>
+        <li><strong>Firebase (Anonymous Auth &amp; Optional Friend Scores):</strong> when cloud sync is enabled, the App relies exclusively on <strong>Firebase Anonymous Authentication</strong> (no email or password) to record pseudonymous gameplay telemetry and store only your public game profile under your player tag: <code>{ nick, tag, bestScore, bestWave, bestPinballScore, updatedAt }</code>. Everything works fully offline without cloud dependency.</li>
+        <li><strong>In-App Purchases (Google Play Billing &amp; Apple StoreKit):</strong> the optional one-time developer-support item <code>com.dmitrydev.pimbam.apex_core</code> is processed securely by Google or Apple. The developer never sees or stores payment card details.</li>
+        <li><strong>Local Notifications:</strong> with your permission, a single on-device comeback reminder may be scheduled 24 hours after minimizing the game. No server push token is required, and notifications can be disabled anytime in Settings.</li>
+      </ul>
+
+      <h2>2. Your Rights &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Instant Local Wipe:</strong> open in-game <em>Settings → Reset Progress</em> or uninstall the App from your device.</li>
+        <li><strong>Notifications Control:</strong> toggle notifications anytime inside in-game Settings or OS settings.</li>
+        <li><strong>Cloud Profile Deletion:</strong> email your 4–6 character player tag (e.g. <code>#AB12</code>) to the contact address below and we will erase the cloud document permanently within 72 hours.</li>
+      </ul>
+
+      <h2>3. Children's Privacy</h2>
+      <p>Because PimBam contains zero ads and collects no personally identifiable information, it is safe for players of all ages under COPPA and GDPR.</p>
+
+      <h2>4. Developer Contact</h2>
+      <p>For privacy inquiries or data deletion requests, please contact the developer directly:<br>
+      E-mail: <a href="mailto:dimaignat001@gmail.com"><strong>dimaignat001@gmail.com</strong></a></p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(l) {
+      var isEn = (l === 'en');
+      document.getElementById('sec-ru').classList.toggle('hidden', isEn);
+      document.getElementById('sec-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-ru').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'ru';
+    }
+    try {
+      var q = new URLSearchParams(window.location.search).get('lang');
+      var nav = (navigator.language || '').toLowerCase();
+      if (q === 'en' || (!q && !nav.startsWith('ru') && !nav.startsWith('be'))) setLang('en');
+    } catch (e) {}
+  </script>
+</body>
+</html>
